@@ -1,0 +1,26 @@
+window.envConfig = {
+    isDev: true,
+    systemType: "VG",
+    serverDomainMapper: {},
+    ssl: false,
+    subDomain: "",
+    clientSubDomain: "",
+    env: "LOCAL",
+    subGuideDomain: "",
+    SGConnectSubDomain: "",
+    enableMsgpackParserAllGames: false,
+    enableMsgpackParserOnNotification: false,
+    websocket: {
+        proxyPath: "aladdins-wishes",
+        route: "aladdins-wishes",
+    },
+    storagePrefixKey: "aladdinswishes",
+    tolgeeUrl: "",
+    subPromotionDomain: "",
+    sentry: {
+        dsn: "",
+        browserUrl: "",
+        urlHash: "",
+        ignoreErrors: [],
+    },
+};
